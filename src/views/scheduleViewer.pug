@@ -23,7 +23,7 @@ script(type="text/javascript").
 	function createPopover(element){
 		var coursenum = html_encode($(element).data('coursenum'));
 		var fos = html_encode($(element).data('fos'));
-		var crns = $(element).data('crns');
+		var crns = html_encode($(element).data('crns'));
 		var coursetitle = html_encode($(element).data('coursetitle'));
 		var html = '<p> ' + fos + ' ' + coursenum + ' with CRN: ' + crns + '</p>';
 		var options = {placement: 'bottom', container: "body", trigger: 'manual', html: true, title: coursetitle};

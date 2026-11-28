@@ -24,7 +24,7 @@ mixin listViewTable(schedule)
 				td.has-data(style='background:rgba('+row.color+', .60)' data-crns=row.crns
 				data-coursenum=row.coursenum data-fos=row.fos data-coursetitle=row.title)
 					| #{row.titleWithDate}
-	h6 CRNs: !{schedule.crnList}
+	h6 CRNs: #{schedule.crnList}
 
 div.panel-group.hide#list-view
 	each pageRow in listSchedule

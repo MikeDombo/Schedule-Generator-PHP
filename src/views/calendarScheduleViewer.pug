@@ -24,7 +24,7 @@ mixin makeCalendar(schedule)
 									td.has-data(style="background:rgba("+rowData.color+", .60)" data-crns=rowData.crns
 									data-coursenum=rowData.coursenum data-fos=rowData.fos data-coursetitle=rowData.title)
 										| #{rowData.title}
-				h6.crn CRNs: !{schedule.crnList}
+				h6.crn CRNs: #{schedule.crnList}
 
 div.panel-group#calendar-view
 	each pageRow in weekSchedule
