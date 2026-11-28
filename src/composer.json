@@ -1,5 +1,10 @@
 {
   "require": {
     "pug-php/pug": "@stable"
+  },
+  "config": {
+    "allow-plugins": {
+      "nodejs-php-fallback/nodejs-php-fallback": true
+    }
   }
 }
